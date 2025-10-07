@@ -13,9 +13,10 @@
 		"resolveJsonModule": true,
 		"isolatedModules": true,
 		"jsx": "preserve",
+		"declaration": true,
+		"emitDeclarationOnly": true,
 		"paths": {
-			"@/*": ["./*"],
-			"asp": ["./ai-sdk-panel/*"]
+			"@/*": ["./*"]
 		},
 		"forceConsistentCasingInFileNames": true,
 		"plugins": [
@@ -25,5 +26,5 @@
 		]
 	},
 	"include": ["next-env.d.ts", ".next/types/**/*.ts", "**/*.ts", "**/*.tsx", "postcss.config.mjs"],
-	"exclude": ["node_modules"]
+	"exclude": ["node_modules", "./ai-sdk-panel/**/*"]
 }
